@@ -1,0 +1,90 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+
+</head>
+<body>
+  <header class="">
+    <div class="max-w-7xl m-auto p-6 flex justify-between items-center">
+
+      <h3 class="text-emerald-500 text-2xl font-semibold">Cultivate</h3>
+      
+      <nav class="hidden md:block space-x-8 text-[18px] font-medium">
+        <a href="#" class="text-gray-600 hover:text-emerald-600 font-medium">Home</a>
+        <a href="#about" class="text-gray-600 hover:text-emerald-600 font-medium">About Us</a>
+        <a href="#contact" class="text-gray-600 hover:text-emerald-600 font-medium">Courses</a>
+        <a href="#tutor" class="text-gray-600 hover:text-emerald-600 font-medium">Instructors</a>
+      </nav>
+
+      <div class="flex gap-4">
+        <button class="hidden md:block px-4 py-2 bg-white text-emerald-600 rounded-lg font-semibold border border-emerald-500 cursor-pointer">Login</button>
+        <button class="hidden md:block px-4 py-2 text-white bg-emerald-600 rounded-lg font-semibold border border-emerald-500 cursor-pointer">Sign Up</button>
+      </div>
+
+
+      <div id="menu-btn" class="md:hidden space-y-1">
+        <div class="w-8 h-1 bg-gray-900"></div>
+        <div class="w-6 h-1 bg-gray-900"></div>
+        <div class="w-4 h-1 bg-gray-900"></div>
+      </div>
+      
+    </div>
+
+    <nav id="mobile-menu" class="hidden md:hidden space-y-2 text-[18px] font-medium my-4">
+      <div class="flex flex-col"> 
+        <a href="#" class="text-gray-600 hover:bg-gray-50 px-6 py-3 font-medium">Home</a>
+        <a href="#about" class="text-gray-600 hover:bg-gray-50 px-6 py-3 font-medium">About Us</a>
+        <a href="#contact" class="text-gray-600 hover:bg-gray-50 px-6 py-3 font-medium">Courses</a>
+        <a href="#contact" class="text-gray-600 hover:bg-gray-50 px-6 py-3 font-medium">Instructors</a>
+     </div>
+
+        
+      <div class="flex flex-col space-y-6 mx-6 mb-5">
+        <button class="text-emerald-500 border border-emerald-500 rounded-2xl bg-white py-3 font-medium text-[18px] cursor-pointer">Login</button>
+        <button class="bg-emerald-500 border border-emerald-500 rounded-2xl text-white py-3 font-medium text-[18px] cursor-pointer">Sign Up</button>
+      </div>
+      
+    </nav>
+
+  </header>
+
+  <!-- Hero section -->
+  <section class="px-4 bg-[url('./images/heroImg.jpg')] bg-gray-800 bg-blend-overlay bg-cover bg-center h-[80vh] flex flex-col items-center justify-center space-y-7">
+    <p class="text-emerald-500 font-smeibold text-2xl uppercase">Master Your Craft</p>
+    <p class="font-bold text-4xl md:text-6xl text-white text-center">Learn from the World's <br><span class="text-emerald-500">Best Instructors</span></p>
+    <p class="w-full md:w-[50%] text-amber-50 text-center text-xl">Experience world-class coaching from the comfort of your home. Join 15,000+ students growing their skills today.</p>
+
+    <div class="flex flex-col md:flex-row w-full items-center justify-center gap-5">
+      <button class="py-4 px-10 bg-emerald-500 text-white font-semibold rounded-4xl cursor-pointer w-full md:w-fit">Explore Courses</button>
+      <button class="py-4 px-10 text-emerald-500 bg-gray-600/80 border border-gray-700 font-semibold rounded-4xl cursor-pointer w-full md:w-fit">Instructors</button>
+    </div>
+  </section>
+ 
+  <!-- About section -->
+  <section class="px-6 max-w-7xl m-auto flex flex-col md:flex-row justify-between items-center gap-10 my-20">
+    <div class="space-y-6">
+      <p class="uppercase text-emerald-500 font-semibold text-[18px]">About Cultivate</p>
+      <p class="font-bold text-3xl">Dedicated to your academic <span class="text-emerald-500 ">excellence.</span></p>
+      <p class="text-xl text-gray-700">At Cultivate, we believe that every student has the potential to master any subject. Our mission is to provide personalized, high-quality coaching in Maths, English, and French that builds confidence and delivers real results.</p>
+    </div>
+    <div>
+      <img class="w-312.5 max-h-80 rounded-2xl" src="./images/heroImg.jpg" alt="">
+    </div> 
+    
+  </section>
+
+
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+</html>
